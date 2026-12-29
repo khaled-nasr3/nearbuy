@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme { --color-navy:#06335f; --color-teal:#12bfa6; --color-sun:#fdb52b; --color-mist:#f3f7fa;
+ --font-sans:Cairo,system-ui,sans-serif; --font-display:'Baloo Bhaijaan 2',Cairo,sans-serif; }
+@layer base { body{ @apply bg-mist text-navy font-sans; } h1,h2{ @apply font-display font-extrabold; }
+ button{ cursor:pointer; } :focus-visible{ outline:2px solid var(--color-teal); outline-offset:2px; } }
+@layer components {
+ .btn{ @apply rounded-full bg-navy px-6 py-2.5 font-bold text-white hover:bg-navy/90; }
+ .btn-light{ @apply rounded-full border border-navy/20 bg-white px-6 py-2.5 font-bold; }
+ .input{ @apply w-full rounded-xl border border-navy/15 bg-white px-4 py-3 outline-none focus:border-teal focus:ring-4 focus:ring-teal/20; }
+ .card{ @apply rounded-3xl border border-navy/10 bg-white p-5; }
+}
